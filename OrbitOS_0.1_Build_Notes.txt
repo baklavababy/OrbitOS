@@ -1,0 +1,10 @@
+Orbit OS 0.1 - build and verification notes
+
+ISO: OrbitOS_0.1_BIOS_Final.iso
+SHA-256: D49799F7C8E561834F07219865BBF6E1D8CCB0DBD2BC65E0CD07F038B492F15A
+Size: 411,648 bytes
+Volume label: ORBIT_OS_0_1
+El Torito: BIOS, no emulation, 64 x 512-byte sectors, boot image at LBA 34
+Boot image: 32,768 bytes; boot sector 512 bytes; Orbit16 kernel 3,606 bytes at physical address 0x7E00
+
+This is an original 16-bit x86 real-mode kernel and VGA Mode 13h desktop; it does not contain Linux or GRUB. It is BIOS-only. The image was assembled and its ISO boot catalogue was inspected. It was not started in VMware or otherwise executed, as requested; the user will perform the first run.

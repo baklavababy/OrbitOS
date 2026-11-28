@@ -1,0 +1,13 @@
+﻿ORBIT OS 1.0 BUILD NOTES
+
+ISO: OrbitOS_1.0_Desktop_BIOS.iso
+ISO size: 411648 bytes
+Kernel binary: 20,706 bytes
+BIOS boot image: 32,768 bytes (64 x 512-byte sectors)
+SHA-256: 166D594792CF741E9D0CBD6E6AB3195432FEE969A89DDEF210D1B1A9A6DF4136
+
+The build completed on 2026-11-28. NASM assembled the custom kernel and xorriso created the BIOS El Torito ISO. The builder reopened the ISO and confirmed its BIOS entry and 64-sector no-emulation boot image.
+
+OrbitOS 1.0 introduces a blue-gradient wallpaper, mixed-case bitmap font, desktop shortcuts, an apps menu, a compact taskbar with named app buttons, and framed application windows. It is a small, single-window custom operating system experiment, not a mature desktop replacement. The windows cannot be moved or resized.
+
+This ISO was not launched in VMware or another virtual machine. The builder checked the ISO structure but did not verify desktop appearance or interaction. You can run it yourself using OrbitOS_1.0_README.md.

@@ -1,0 +1,13 @@
+﻿ORBIT OS 0.8 BUILD NOTES
+
+ISO: OrbitOS_0.8_BIOS.iso
+ISO size: 411648 bytes
+Kernel binary: 20,344 bytes
+BIOS boot image: 32,768 bytes (64 x 512-byte sectors)
+SHA-256: 809C034C773431CEC3CB340B22AE4693C84748D66A9B1FA401264A68EA82C783
+
+The build completed on 2026-11-28. NASM assembled the kernel and xorriso created the BIOS El Torito ISO. The builder reopened the ISO and confirmed its BIOS entry and 64-sector no-emulation boot image.
+
+OrbitOS 0.8 replaces the old launcher screen with a desktop wallpaper, app shortcuts, a Start-style app list, a taskbar, and fixed-size app windows with close/minimize controls. It still shows one app window at a time; windows cannot be dragged or resized.
+
+This ISO was not launched in VMware or another virtual machine. The builder checked the ISO structure but did not verify desktop appearance or interaction. You can run it yourself using OrbitOS_0.8_README.md.

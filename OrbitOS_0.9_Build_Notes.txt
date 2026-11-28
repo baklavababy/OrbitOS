@@ -1,0 +1,13 @@
+﻿ORBIT OS 0.9 BUILD NOTES
+
+ISO: OrbitOS_0.9_BIOS.iso
+ISO size: 411648 bytes
+Kernel binary: 19,967 bytes
+BIOS boot image: 32,768 bytes (64 x 512-byte sectors)
+SHA-256: 89818C3C4342C9E0D323D58FE82931D424088455E1F5E1C700C7B27294B66E53
+
+The build completed on 2026-11-28. NASM assembled the kernel and xorriso created the BIOS El Torito ISO. The builder reopened the ISO and confirmed its BIOS entry and 64-sector no-emulation boot image.
+
+OrbitOS 0.9 now uses a modern blue-gray desktop with app shortcuts, a Start menu, a bottom taskbar with named app buttons, and framed app windows with title bars and close/minimize controls. The drawing grid was made finer to reduce the blocky text. The shell still shows one fixed-size app window at a time; windows cannot be dragged or resized.
+
+This ISO was not launched in VMware or another virtual machine. The builder checked the ISO structure but did not verify desktop appearance or interaction. You can run it yourself using OrbitOS_0.9_README.md.

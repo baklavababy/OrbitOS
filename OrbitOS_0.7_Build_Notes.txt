@@ -1,0 +1,13 @@
+﻿ORBIT OS 0.7 BUILD NOTES
+
+ISO: OrbitOS_0.7_BIOS.iso
+ISO size: 411648 bytes
+Kernel binary: 18,665 bytes
+BIOS boot image: 32,768 bytes (64 x 512-byte sectors)
+SHA-256: C2CB480A25EF9CAD47F959C62618A515C3E60E6437CE034883F88044431ECD7E
+
+The build completed on 2026-11-28. NASM assembled the kernel and xorriso created the BIOS El Torito ISO. The builder reopened the ISO and confirmed its BIOS entry and 64-sector no-emulation boot image.
+
+This version also limits non-1080p VBE fallback modes to 1280x800 so a typical VMware window can show the whole desktop. It preserves the exact 1920x1080 mode when the VM firmware offers it. Crowded desktop labels were shortened.
+
+This ISO was not launched in VMware or another virtual machine. The builder checked the ISO structure but did not verify guest display fit. You can run it yourself using OrbitOS_0.7_README.md.

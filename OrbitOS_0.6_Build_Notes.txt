@@ -1,0 +1,13 @@
+﻿ORBIT OS 0.6 BUILD NOTES
+
+ISO: OrbitOS_0.6_BIOS.iso
+ISO size: 411648 bytes
+Kernel binary: 18,668 bytes
+BIOS boot image: 32,768 bytes (64 x 512-byte sectors)
+SHA-256: E508A5B963B13A1CC1A4756876D5B38DDCE93E9AF15CA32A521F9AED655D4762
+
+The build completed on 2026-11-28. NASM assembled the kernel and xorriso created the BIOS El Torito ISO. The builder reopened the ISO and confirmed its BIOS entry and 64-sector no-emulation boot image.
+
+OrbitOS 0.6 fixes the framebuffer scanline step that caused stripes and fixes the font bit order that made text appear backwards. Orbit Browser and the custom kernel remain included.
+
+This ISO was not launched in VMware or another virtual machine. The builder checked the ISO structure but did not verify the guest display or live networking. You can run it yourself using the VMware setup in OrbitOS_0.6_README.md.

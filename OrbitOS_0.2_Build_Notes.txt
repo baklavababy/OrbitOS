@@ -1,0 +1,14 @@
+﻿Orbit OS 0.2 - build and verification notes
+
+ISO: OrbitOS_0.2_BIOS.iso
+SHA-256: C1C0EB3D42710B6C1C63443BDABF01FBF41D0E42E1A5062C158FB0EF3B461237
+Size: 411648 bytes
+Boot image: 32,768 bytes; 64 x 512-byte sectors
+Orbit16 kernel: 5695 bytes at physical address 0x7E00
+Firmware: legacy BIOS, El Torito no-emulation. UEFI is not supported.
+
+Implemented in 0.2: original 16-bit assembly kernel, VBE 32-bit linear-framebuffer display, preference for 1920x1080 with supported-mode fallback, scaled custom desktop, BIOS keyboard, PS/2 mouse polling and software cursor, clickable home cards, RAM notebook, terminal commands, and system page.
+
+Not implemented: browser, Ethernet driver, TCP/IP, Internet access, Wi-Fi, filesystem, persistent storage, installer, multitasking, USB support, or UEFI. VMware guest networking is virtual Ethernet and Orbit does not yet have a driver or network stack.
+
+The ISO was assembled and its El Torito BIOS entry and 64-sector boot load were checked by reopening it with xorriso. The operating system was not launched in VMware or otherwise run; the user will perform the first boot.

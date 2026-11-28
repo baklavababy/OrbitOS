@@ -1,0 +1,13 @@
+﻿ORBIT OS 0.4 BUILD NOTES
+
+ISO: OrbitOS_0.4_BIOS.iso
+ISO size: 411648 bytes (402 KiB)
+Kernel binary: 18,672 bytes
+BIOS boot image: 32,768 bytes (64 sectors)
+SHA-256: F6E2362D01CA1CB31A61496A88033E0E2C592912CDF56DFE1E1F13B7FCE040F4
+
+The build completed on 2026-11-28. NASM assembled the kernel and xorriso created a BIOS El Torito ISO. The builder reopened the ISO and confirmed its BIOS entry and 64-sector no-emulation boot image.
+
+Orbit's own kernel, VMware E1000 driver, DHCP, gateway ARP, DNS A lookup, TCP client, and Orbit Browser are included in the image. The browser requests only plain HTTP on port 80 and renders a small text-only view. It does not include Firefox, HTTPS/TLS, JavaScript, CSS layout, images, or page links.
+
+This ISO was not launched in VMware or another virtual machine. The build environment could assemble and structurally inspect the ISO, but did not verify a guest boot or live network traffic. You can run it yourself in VMware using the setup in OrbitOS_0.4_README.md.

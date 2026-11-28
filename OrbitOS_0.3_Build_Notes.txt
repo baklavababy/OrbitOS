@@ -1,0 +1,14 @@
+﻿Orbit OS 0.3 - build and verification notes
+
+ISO: OrbitOS_0.3_BIOS.iso
+SHA-256: 2154CA33EF7AA70503B4BB6965AD46C9379F793A09C810FCF51F8FDD9E5A1E4E
+Size: 411648 bytes
+Boot image: 32,768 bytes; 64 x 512-byte sectors
+Orbit16 kernel: 10803 bytes at physical address 0x7E00
+Firmware: legacy BIOS, El Torito no-emulation. UEFI is not supported.
+
+Implemented in 0.3: original 16-bit assembly kernel; VBE framebuffer desktop targeting 1920x1080 with supported-mode fallback; BIOS keyboard; PS/2 mouse cursor; VMware Intel E1000 (82545EM/82540EM) PCI/MMIO driver; low-memory DMA RX/TX rings with polled Ethernet frame routines; DHCPv4 Discover/Offer/Request/Acknowledge client; and display of the offered IPv4 address, subnet mask, router, and DNS server.
+
+Not implemented: general ARP/IPv4 routing, DNS queries, TCP, HTTP/HTTPS, or a browser. VMware provides virtual Ethernet over the host connection; this guest has no Wi-Fi adapter or Wi-Fi radio driver.
+
+The ISO was assembled and its BIOS El Torito entry and 64-sector boot load were checked by reopening it with xorriso. The OS and E1000/DHCP path were not run in VMware; the user will perform the first boot.
