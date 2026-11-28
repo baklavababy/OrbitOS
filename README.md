@@ -1,7 +1,7 @@
 # OrbitOS
 
 Welcome to **Orbit OS**!
-
+# this dosnt use any mainstream kernel because i made it!
 Orbit OS is my own operating system project that I'm currently developing. I've always been interested in computers, operating systems, programming and all the little things that happen behind the scenes to make everything work. At some point, I decided I wanted to try making an operating system of my own, and that's where Orbit OS came from.
 
 The idea is to build something from the ground up, experiment with different technologies, try out new ideas and see just how far I can take the project. I want to explore how operating systems work, how their different components interact with each other, and what goes into putting everything together.
